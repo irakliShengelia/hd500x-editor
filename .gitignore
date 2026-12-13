@@ -1,0 +1,15 @@
+# Build output
+.build/
+.swiftpm/
+build/
+dist/
+.DS_Store
+
+# Your own preset data, not source code
+*.bin
+backups/
+dumps/
+replaced/
+
+# Local research notes, not published
+firmware/
