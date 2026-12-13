@@ -19,7 +19,7 @@ the window, and the other way round.
 
 The code is open source under the GNU General Public License v3 (see [License](#license)), so you
 can build the app yourself (see [Building from source](#building-from-source)). Ready-made signed
-builds are coming to [thinkscale.dev/HD500X](https://thinkscale.dev/HD500X/), and buying one
+builds are coming to [hd500x.digitize.ge](https://hd500x.digitize.ge/), and buying one
 supports the project. The sections from *What it does* to *AI agents* double as the user guide.
 
 ## What it does
